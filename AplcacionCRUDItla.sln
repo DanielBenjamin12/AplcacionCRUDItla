@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Capa_Datos", "Capa_Datos\Ca
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Capa_Entidad", "Capa_Entidad\Capa_Entidad.csproj", "{17B08B7D-688C-44D9-B287-446A8D20CE06}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Capa_Negocio", "Capa_Negocio\Capa_Negocio.csproj", "{EE7BCD09-EBEA-4302-9085-F7B11DECCACE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{17B08B7D-688C-44D9-B287-446A8D20CE06}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{17B08B7D-688C-44D9-B287-446A8D20CE06}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{17B08B7D-688C-44D9-B287-446A8D20CE06}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE7BCD09-EBEA-4302-9085-F7B11DECCACE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE7BCD09-EBEA-4302-9085-F7B11DECCACE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE7BCD09-EBEA-4302-9085-F7B11DECCACE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE7BCD09-EBEA-4302-9085-F7B11DECCACE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
