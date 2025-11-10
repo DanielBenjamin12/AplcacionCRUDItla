@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -67,7 +67,7 @@ namespace AplcacionCRUDItla
         {
             if (codigotextBox.Text != "")
             {
-                if (MessageBox.Show($"�Deseas modificar a ${nombretextBox.Text}?", "Mensaje", MessageBoxButtons.YesNo, MessageBoxIcon.Information) == System.Windows.Forms.DialogResult.Yes)
+                if (MessageBox.Show($"¿Deseas modificar a {nombretextBox.Text}?", "Mensaje", MessageBoxButtons.YesNo, MessageBoxIcon.Information) == System.Windows.Forms.DialogResult.Yes)
                 {
                     mantenimiento("2");
                     limpiar();
@@ -79,7 +79,7 @@ namespace AplcacionCRUDItla
         {
             if (codigotextBox.Text != "")
             {
-                if (MessageBox.Show($"�Deseas eliminar a ${nombretextBox.Text}?", "Mensaje", MessageBoxButtons.YesNo, MessageBoxIcon.Information) == System.Windows.Forms.DialogResult.Yes)
+                if (MessageBox.Show($"¿Deseas eliminar a {nombretextBox.Text}?", "Mensaje", MessageBoxButtons.YesNo, MessageBoxIcon.Information) == System.Windows.Forms.DialogResult.Yes)
                 {
                     mantenimiento("3");
                     limpiar();
