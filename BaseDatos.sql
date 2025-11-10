@@ -68,3 +68,48 @@ BEGIN
     END
 END
 GO
+
+
+
+
+USE ContactosDB;
+GO
+
+EXEC sp_mantenimiento_contactos 
+    @IdContacto = NULL, 
+    @Nombre = 'Laura Martínez', 
+    @Telefono = '809-555-1234', 
+    @Email = 'laura.martinez@example.com', 
+    @Accion = '1';
+
+EXEC sp_mantenimiento_contactos 
+    @IdContacto = NULL, 
+    @Nombre = 'Carlos Pérez', 
+    @Telefono = '829-555-5678', 
+    @Email = 'carlos.perez@example.com', 
+    @Accion = '1';
+
+EXEC sp_mantenimiento_contactos 
+    @IdContacto = NULL, 
+    @Nombre = 'Ana Gómez', 
+    @Telefono = '849-555-9012', 
+    @Email = 'ana.gomez@example.com', 
+    @Accion = '1';
+
+EXEC sp_mantenimiento_contactos 
+    @IdContacto = NULL, 
+    @Nombre = 'José Ramírez', 
+    @Telefono = '809-555-3456', 
+    @Email = 'jose.ramirez@example.com', 
+    @Accion = '1';
+
+EXEC sp_mantenimiento_contactos 
+    @IdContacto = NULL, 
+    @Nombre = 'María López', 
+    @Telefono = '829-555-7890', 
+    @Email = 'maria.lopez@example.com', 
+    @Accion = '1';
+GO
+
+SELECT * FROM Contactos;
+GO
